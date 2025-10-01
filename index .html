@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eco-Rebelión: El futuro es nuestro | Cine Andino</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;900&family=Poppins:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <!-- Sección HERO -->
+    <header class="hero-section">
+        <div class="video-background">
+            <video autoplay muted loop id="bg-video">
+                <!-- Reemplaza 'tu-video.mp4' con la URL de un video del tráiler -->
+                <source src="https://assets.mixkit.co/videos/preview/mixkit-flying-over-an-urban-river-1227-large.mp4" type="video/mp4">
+                Tu navegador no soporta el tag de video.
+            </video>
+        </div>
+        <div class="overlay"></div>
+        <div class="hero-content">
+            <h1 class="movie-title">Eco-Rebelión</h1>
+            <p class="movie-tagline">El futuro es nuestro</p>
+            <div class="countdown">
+                <!-- Se implementará con JavaScript -->
+                <div class="countdown-item"><span id="days">00</span><br>Días</div>
+                <div class="countdown-item"><span id="hours">00</span><br>Horas</div>
+                <div class="countdown-item"><span id="minutes">00</span><br>Minutos</div>
+            </div>
+            <a href="#buy-tickets" class="cta-button">Compra tu entrada ahora</a>
+        </div>
+    </header>
+
+    <!-- Sección DESCRIPCIÓN Y TRÁILER -->
+    <section id="synopsis-trailer" class="content-section">
+        <div class="container">
+            <h2>El destino de La Paz está en sus manos.</h2>
+            <div class="synopsis-box">
+                <p>En una La Paz del futuro, los jóvenes se enfrentan a un régimen autoritario que ha prohibido el contacto con la naturaleza. Killa, una joven hacker, y su grupo de amigos descubren un secreto que podría devolver la vida a la flora y fauna de la ciudad, desatando una rebelión por la libertad.</p>
+                <a href="https://www.youtube.com/embed/dQw4w9WgXcQ" target="_blank" class="trailer-button">Ver tráiler completo</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección PERSONAJES -->
+    <section id="characters" class="content-section bg-dark">
+        <div class="container">
+            <h2>Conoce a los líderes de la rebelión</h2>
+            <div class="character-grid">
+                <div class="character-card">
+                    <img src="https://via.placeholder.com/300x400.png?text=Killa" alt="Killa">
+                    <h3>Killa</h3>
+                    <p>La hacker genio que descubre la verdad.</p>
+                </div>
+                <div class="character-card">
+                    <img src="https://via.placeholder.com/300x400.png?text=Inti" alt="Inti">
+                    <h3>Inti</h3>
+                    <p>El líder carismático de la resistencia.</p>
+                </div>
+                <div class="character-card">
+                    <img src="https://via.placeholder.com/300x400.png?text=Pacha" alt="Pacha">
+                    <h3>Pacha</h3>
+                    <p>La experta en tecnología de drones.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección COMPRA DE ENTRADAS -->
+    <section id="buy-tickets" class="content-section">
+        <div class="container">
+            <h2>Compra tus entradas</h2>
+            <div class="ticket-selection">
+                <div class="location-selector">
+                    <label for="cine-select">Selecciona tu cine:</label>
+                    <select id="cine-select">
+                        <option value="cine-andino">Cine Andino - San Jorge</option>
+                        <option value="cine-el-alto">Cine El Alto - Ciudad Satélite</option>
+                    </select>
+                </div>
+                <div class="showtime-grid">
+                    <button class="showtime-button">16:30</button>
+                    <button class="showtime-button">19:00</button>
+                    <button class="showtime-button">21:30</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="social-icons">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-tiktok"></i></a>
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+        </div>
+        <p>&copy; 2025 Cine Andino. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
